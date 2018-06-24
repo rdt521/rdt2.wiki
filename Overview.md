@@ -1,1 +1,1 @@
-Welcome to the rdt2 wiki!
+[Second page](second-page)Welcome to the rdt2 wiki!
